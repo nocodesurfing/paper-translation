@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(grep -v \"^/Users/gangyoon/Desktop/논문 번역$\")",
+      "Bash(mkdir -p \"/Users/gangyoon/Desktop/논문 번역/output/step1_analysis\")",
+      "Bash(python .claude/skills/pdf-parser/scripts/extract_layout.py --input input/paper.pdf --output output/step1_analysis/analysis.json)",
+      "Bash(python3 .claude/skills/pdf-parser/scripts/extract_layout.py --input input/paper.pdf --output output/step1_analysis/analysis.json)",
+      "Bash(pip3 install pymupdf pdfplumber Pillow)",
+      "Bash(python3 -c \":*)",
+      "Bash(mkdir -p \"/Users/gangyoon/Desktop/논문 번역/output/step2_images\")",
+      "Bash(python3 .claude/skills/pdf-parser/scripts/crop_elements.py --input input/paper.pdf --analysis output/step1_analysis/analysis.json --output-dir output/step2_images/)",
+      "Bash(mkdir -p \"/Users/gangyoon/Desktop/논문 번역/output/step3_chunks\")",
+      "Bash(python3 .claude/skills/pdf-parser/scripts/extract_text.py --input input/paper.pdf --analysis output/step1_analysis/analysis.json --output output/step3_chunks/)",
+      "Bash(mkdir -p \"/Users/gangyoon/Desktop/논문 번역/output/step5_merged\")",
+      "Bash(python3 .claude/skills/translation-validator/scripts/validate_coverage.py --chunks output/step3_chunks/chunks.json --translated output/step4_translated/ --output output/step5_merged/coverage_report.json)",
+      "Bash(python3 .claude/skills/translation-validator/scripts/check_terminology.py --translated output/step4_translated/ --glossary docs/terminology_glossary.md --output output/step5_merged/terminology_report.json)",
+      "Bash(python3 -c \"import json,sys; r=json.load\\(sys.stdin\\); issues=[i for i in r.get\\(''issues'',[]\\) if i.get\\(''status''\\)==''inconsistent'']; print\\(f''불일치 용어: {len\\(issues\\)}개''\\); [print\\(f''  - {i}''\\) for i in issues]\")",
+      "Bash(pip3 install reportlab)",
+      "Bash(python3 .claude/skills/pdf-assembler/scripts/assemble_pdf.py --translation output/step5_merged/merged_translation.json --images output/step2_images/ --original input/paper.pdf --output output/step6_assembled/draft.pdf)",
+      "Bash(python3 -c \"from reportlab.lib.pagesizes import A4; print\\(''OK''\\)\")",
+      "Bash(python3 -c \"import sys; print\\(sys.executable\\)\")",
+      "Bash(/Library/Frameworks/Python.framework/Versions/3.14/bin/python3 .claude/skills/pdf-assembler/scripts/assemble_pdf.py --translation output/step5_merged/merged_translation.json --images output/step2_images/ --original input/paper.pdf --output output/step6_assembled/draft.pdf)",
+      "Bash(python3 -c \"import reportlab.lib.units as u; print\\(dir\\(u\\)\\)\")",
+      "Bash(python3 .claude/skills/translation-validator/scripts/validate_coverage.py --chunks output/step3_chunks/chunks.json --translated output/step4_translated/ --output output/step5_merged/)",
+      "Bash(python3 output/step6_assembled/rebuild_inplace.py)"
+    ]
+  }
+}

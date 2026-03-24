@@ -1,0 +1,60 @@
+{
+  "elements": [
+    {
+      "id": "img1",
+      "type": "figure",
+      "file": "fig_001.png",
+      "page": 1,
+      "bbox": [
+        261.7,
+        515.92,
+        430.11,
+        683.54
+      ],
+      "caption_original": "",
+      "caption_translated": ""
+    },
+    {
+      "id": "img2",
+      "type": "figure",
+      "file": "fig_002.png",
+      "page": 1,
+      "bbox": [
+        429.72,
+        515.92,
+        513.93,
+        683.54
+      ],
+      "caption_original": "",
+      "caption_translated": ""
+    },
+    {
+      "id": "draw3",
+      "type": "diagram",
+      "file": "fig_003.png",
+      "page": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        612.0,
+        659.93
+      ],
+      "caption_original": "",
+      "caption_translated": ""
+    },
+    {
+      "id": "draw4",
+      "type": "diagram",
+      "file": "fig_004.png",
+      "page": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      "caption_original": "",
+      "caption_translated": ""
+    }
+  ]
+}

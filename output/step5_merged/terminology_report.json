@@ -1,0 +1,92 @@
+{
+  "total_terms_found": 17,
+  "inconsistencies": [],
+  "glossary_violations": [],
+  "all_term_mappings": {
+    "harmlessness": {
+      "피드백으로부터의 무해성": [
+        "chunk_01"
+      ]
+    },
+    "ai": {
+      "인공지능": [
+        "chunk_01"
+      ]
+    },
+    "align": {
+      "이를 인간이 동의할 수 있는 원칙들과 정렬": [
+        "chunk_01"
+      ]
+    },
+    "general-purpose language model": {
+      "우리는 범용 언어 모델": [
+        "chunk_01"
+      ]
+    },
+    "crowdworker": {
+      "이 접근법은 인간 크라우드워커": [
+        "chunk_01"
+      ]
+    },
+    "fine-tune": {
+      "시스템을 미세 조정": [
+        "chunk_01"
+      ]
+    },
+    "constitution": {
+      "헌법": [
+        "chunk_01"
+      ]
+    },
+    "trade-off": {
+      "이는 모델을 인간의 선호도에 맞추는 기존 기술들이 무해성과 유용성 사이의 트레이드오프": [
+        "chunk_01"
+      ]
+    },
+    "scalability": {
+      "의 추가적인 장점으로는 확장성": [
+        "chunk_01"
+      ]
+    },
+    "transparency": {
+      "과 향상된 모델 투명성": [
+        "chunk_01"
+      ]
+    },
+    "pareto improvement": {
+      "보다 유용성과 무해성 모두에서 우수한 파레토 개선": [
+        "chunk_01"
+      ]
+    },
+    "self-critique": {
+      "모델의 자기 비판": [
+        "chunk_01"
+      ]
+    },
+    "self-revision": {
+      "및 자기 수정": [
+        "chunk_01"
+      ]
+    },
+    "ai alignment": {
+      "정렬": [
+        "chunk_01"
+      ]
+    },
+    "calibrated trust": {
+      "시스템에 대한 보정된 신뢰": [
+        "chunk_01"
+      ]
+    },
+    "red-teaming": {
+      "는 유용성과 무해성을 더 양립 가능하게 만들어 레드팀": [
+        "chunk_01"
+      ]
+    },
+    "generalize": {
+      "행동이 일반화": [
+        "chunk_01"
+      ]
+    }
+  }
+}

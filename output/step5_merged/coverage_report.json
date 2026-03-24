@@ -1,0 +1,16 @@
+{
+  "total_chunks": 1,
+  "translated_chunks": 1,
+  "failed_chunks": [],
+  "skipped_chunks": [],
+  "coverage_ok": [
+    {
+      "id": "chunk_01",
+      "original_words": 739,
+      "translated_words": 601,
+      "ratio": 0.813,
+      "coverage_ok": true
+    }
+  ],
+  "coverage_warn": []
+}

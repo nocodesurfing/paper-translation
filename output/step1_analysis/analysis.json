@@ -1,0 +1,37 @@
+{
+  "total_pages": 2,
+  "sections": [
+    {
+      "id": "s1",
+      "title": "Full Text",
+      "pages": [
+        1,
+        2
+      ]
+    }
+  ],
+  "non_text_elements": [
+    {
+      "id": "img1",
+      "type": "figure",
+      "page": 1,
+      "bbox": [
+        261.7,
+        515.92,
+        430.11,
+        683.54
+      ]
+    },
+    {
+      "id": "img2",
+      "type": "figure",
+      "page": 1,
+      "bbox": [
+        429.72,
+        515.92,
+        513.93,
+        683.54
+      ]
+    }
+  ]
+}
